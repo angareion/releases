@@ -21,7 +21,7 @@ signing — see the verification instructions in each release, or
 
 ## Latest downloads
 
-Current versions: **`ang` 0.14.3** ([release notes](https://github.com/angareion/releases/releases/tag/ang-v0.14.3)) and **`angareion-mcp` 0.14.2** ([release notes](https://github.com/angareion/releases/releases/tag/angareion-mcp-v0.14.2)).
+Current versions: **`ang` 0.14.3** ([release notes](https://github.com/angareion/releases/releases/tag/ang-v0.14.3)) and **`angareion-mcp` 0.14.4** ([release notes](https://github.com/angareion/releases/releases/tag/angareion-mcp-v0.14.4)).
 Every file below has a matching `.sigstore.json` signature bundle next to it in the release, and each
 release carries a `checksums.txt`.
 
@@ -67,14 +67,14 @@ Checksums: [`checksums.txt`](https://github.com/angareion/releases/releases/down
 
 | Platform | Download |
 |---|---|
-| macOS, Apple silicon | [`angareion-mcp_0.14.2_darwin_arm64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.2/angareion-mcp_0.14.2_darwin_arm64) |
-| macOS, Intel | [`angareion-mcp_0.14.2_darwin_amd64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.2/angareion-mcp_0.14.2_darwin_amd64) |
-| Linux, x86-64 | [`angareion-mcp_0.14.2_linux_amd64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.2/angareion-mcp_0.14.2_linux_amd64) |
-| Linux, ARM64 | [`angareion-mcp_0.14.2_linux_arm64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.2/angareion-mcp_0.14.2_linux_arm64) |
-| Windows, x86-64 | [`angareion-mcp_0.14.2_windows_amd64.exe`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.2/angareion-mcp_0.14.2_windows_amd64.exe) |
-| Windows, ARM64 | [`angareion-mcp_0.14.2_windows_arm64.exe`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.2/angareion-mcp_0.14.2_windows_arm64.exe) |
+| macOS, Apple silicon | [`angareion-mcp_0.14.4_darwin_arm64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.4/angareion-mcp_0.14.4_darwin_arm64) |
+| macOS, Intel | [`angareion-mcp_0.14.4_darwin_amd64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.4/angareion-mcp_0.14.4_darwin_amd64) |
+| Linux, x86-64 | [`angareion-mcp_0.14.4_linux_amd64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.4/angareion-mcp_0.14.4_linux_amd64) |
+| Linux, ARM64 | [`angareion-mcp_0.14.4_linux_arm64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.4/angareion-mcp_0.14.4_linux_arm64) |
+| Windows, x86-64 | [`angareion-mcp_0.14.4_windows_amd64.exe`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.4/angareion-mcp_0.14.4_windows_amd64.exe) |
+| Windows, ARM64 | [`angareion-mcp_0.14.4_windows_arm64.exe`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.4/angareion-mcp_0.14.4_windows_arm64.exe) |
 
-Checksums: [`checksums.txt`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.2/checksums.txt)
+Checksums: [`checksums.txt`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.4/checksums.txt)
 
 ### Skill packs
 
