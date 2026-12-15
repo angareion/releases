@@ -21,7 +21,7 @@ signing — see the verification instructions in each release, or
 
 ## Latest downloads
 
-Current versions: **`ang` 0.14.5** ([release notes](https://github.com/angareion/releases/releases/tag/ang-v0.14.5)) and **`angareion-mcp` 0.14.5** ([release notes](https://github.com/angareion/releases/releases/tag/angareion-mcp-v0.14.5)).
+Current versions: **`ang` 0.14.6** ([release notes](https://github.com/angareion/releases/releases/tag/ang-v0.14.6)) and **`angareion-mcp` 0.14.6** ([release notes](https://github.com/angareion/releases/releases/tag/angareion-mcp-v0.14.6)).
 Every file below has a matching `.sigstore.json` signature bundle next to it in the release, and each
 release carries a `checksums.txt`.
 
@@ -43,7 +43,7 @@ folder to your user `PATH` (use the ARM64 download in the table below on ARM mac
 ```powershell
 $dir = "$env:USERPROFILE\.local\bin"
 New-Item -ItemType Directory -Force $dir | Out-Null
-Invoke-WebRequest "https://github.com/angareion/releases/releases/download/ang-v0.14.5/ang_0.14.5_windows_amd64.exe" -OutFile "$dir\ang.exe"
+Invoke-WebRequest "https://github.com/angareion/releases/releases/download/ang-v0.14.6/ang_0.14.6_windows_amd64.exe" -OutFile "$dir\ang.exe"
 [Environment]::SetEnvironmentVariable("Path", "$([Environment]::GetEnvironmentVariable('Path','User'));$dir", "User")
 ```
 
@@ -54,39 +54,39 @@ Or download the binary for your platform directly:
 
 | Platform | Download |
 |---|---|
-| macOS, Apple silicon | [`ang_0.14.5_darwin_arm64`](https://github.com/angareion/releases/releases/download/ang-v0.14.5/ang_0.14.5_darwin_arm64) |
-| macOS, Intel | [`ang_0.14.5_darwin_amd64`](https://github.com/angareion/releases/releases/download/ang-v0.14.5/ang_0.14.5_darwin_amd64) |
-| Linux, x86-64 | [`ang_0.14.5_linux_amd64`](https://github.com/angareion/releases/releases/download/ang-v0.14.5/ang_0.14.5_linux_amd64) |
-| Linux, ARM64 | [`ang_0.14.5_linux_arm64`](https://github.com/angareion/releases/releases/download/ang-v0.14.5/ang_0.14.5_linux_arm64) |
-| Windows, x86-64 | [`ang_0.14.5_windows_amd64.exe`](https://github.com/angareion/releases/releases/download/ang-v0.14.5/ang_0.14.5_windows_amd64.exe) |
-| Windows, ARM64 | [`ang_0.14.5_windows_arm64.exe`](https://github.com/angareion/releases/releases/download/ang-v0.14.5/ang_0.14.5_windows_arm64.exe) |
+| macOS, Apple silicon | [`ang_0.14.6_darwin_arm64`](https://github.com/angareion/releases/releases/download/ang-v0.14.6/ang_0.14.6_darwin_arm64) |
+| macOS, Intel | [`ang_0.14.6_darwin_amd64`](https://github.com/angareion/releases/releases/download/ang-v0.14.6/ang_0.14.6_darwin_amd64) |
+| Linux, x86-64 | [`ang_0.14.6_linux_amd64`](https://github.com/angareion/releases/releases/download/ang-v0.14.6/ang_0.14.6_linux_amd64) |
+| Linux, ARM64 | [`ang_0.14.6_linux_arm64`](https://github.com/angareion/releases/releases/download/ang-v0.14.6/ang_0.14.6_linux_arm64) |
+| Windows, x86-64 | [`ang_0.14.6_windows_amd64.exe`](https://github.com/angareion/releases/releases/download/ang-v0.14.6/ang_0.14.6_windows_amd64.exe) |
+| Windows, ARM64 | [`ang_0.14.6_windows_arm64.exe`](https://github.com/angareion/releases/releases/download/ang-v0.14.6/ang_0.14.6_windows_arm64.exe) |
 
-Checksums: [`checksums.txt`](https://github.com/angareion/releases/releases/download/ang-v0.14.5/checksums.txt)
+Checksums: [`checksums.txt`](https://github.com/angareion/releases/releases/download/ang-v0.14.6/checksums.txt)
 
 ### Angareion MCP server (`angareion-mcp`)
 
 | Platform | Download |
 |---|---|
-| macOS, Apple silicon | [`angareion-mcp_0.14.5_darwin_arm64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.5/angareion-mcp_0.14.5_darwin_arm64) |
-| macOS, Intel | [`angareion-mcp_0.14.5_darwin_amd64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.5/angareion-mcp_0.14.5_darwin_amd64) |
-| Linux, x86-64 | [`angareion-mcp_0.14.5_linux_amd64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.5/angareion-mcp_0.14.5_linux_amd64) |
-| Linux, ARM64 | [`angareion-mcp_0.14.5_linux_arm64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.5/angareion-mcp_0.14.5_linux_arm64) |
-| Windows, x86-64 | [`angareion-mcp_0.14.5_windows_amd64.exe`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.5/angareion-mcp_0.14.5_windows_amd64.exe) |
-| Windows, ARM64 | [`angareion-mcp_0.14.5_windows_arm64.exe`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.5/angareion-mcp_0.14.5_windows_arm64.exe) |
+| macOS, Apple silicon | [`angareion-mcp_0.14.6_darwin_arm64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.6/angareion-mcp_0.14.6_darwin_arm64) |
+| macOS, Intel | [`angareion-mcp_0.14.6_darwin_amd64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.6/angareion-mcp_0.14.6_darwin_amd64) |
+| Linux, x86-64 | [`angareion-mcp_0.14.6_linux_amd64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.6/angareion-mcp_0.14.6_linux_amd64) |
+| Linux, ARM64 | [`angareion-mcp_0.14.6_linux_arm64`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.6/angareion-mcp_0.14.6_linux_arm64) |
+| Windows, x86-64 | [`angareion-mcp_0.14.6_windows_amd64.exe`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.6/angareion-mcp_0.14.6_windows_amd64.exe) |
+| Windows, ARM64 | [`angareion-mcp_0.14.6_windows_arm64.exe`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.6/angareion-mcp_0.14.6_windows_arm64.exe) |
 
-Checksums: [`checksums.txt`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.5/checksums.txt)
+Checksums: [`checksums.txt`](https://github.com/angareion/releases/releases/download/angareion-mcp-v0.14.6/checksums.txt)
 
 ### Skill packs
 
 | For | Download |
 |---|---|
-| Joule Work Desktop (import under **Extensions → Skills → Import**; do not unzip) | [`angareion-skills-joule-v0.14.5.zip`](https://github.com/angareion/releases/releases/download/ang-v0.14.5/angareion-skills-joule-v0.14.5.zip) |
-| Joule local proxy (needs Node.js 18 or newer; unzip and follow its `README.md`) | [`angareion-joule-local-proxy-v0.14.5.zip`](https://github.com/angareion/releases/releases/download/ang-v0.14.5/angareion-joule-local-proxy-v0.14.5.zip) |
-| Claude | [`angareion-skills-claude-v0.14.5.zip`](https://github.com/angareion/releases/releases/download/ang-v0.14.5/angareion-skills-claude-v0.14.5.zip) |
-| Perplexity | [`angareion-skills-perplexity-v0.14.5.zip`](https://github.com/angareion/releases/releases/download/ang-v0.14.5/angareion-skills-perplexity-v0.14.5.zip) |
-| Codex plugin | [`angareion-codex-plugin-v0.14.5.tar.gz`](https://github.com/angareion/releases/releases/download/ang-v0.14.5/angareion-codex-plugin-v0.14.5.tar.gz) |
-| All skills, as a zip | [`angareion-skills-v0.14.5.zip`](https://github.com/angareion/releases/releases/download/ang-v0.14.5/angareion-skills-v0.14.5.zip) |
-| All skills, as a tarball | [`angareion-skills-v0.14.5.tar.gz`](https://github.com/angareion/releases/releases/download/ang-v0.14.5/angareion-skills-v0.14.5.tar.gz) |
+| Joule Work Desktop (import under **Extensions → Skills → Import**; do not unzip) | [`angareion-skills-joule-v0.14.6.zip`](https://github.com/angareion/releases/releases/download/ang-v0.14.6/angareion-skills-joule-v0.14.6.zip) |
+| Joule local proxy (needs Node.js 18 or newer; unzip and follow its `README.md`) | [`angareion-joule-local-proxy-v0.14.6.zip`](https://github.com/angareion/releases/releases/download/ang-v0.14.6/angareion-joule-local-proxy-v0.14.6.zip) |
+| Claude | [`angareion-skills-claude-v0.14.6.zip`](https://github.com/angareion/releases/releases/download/ang-v0.14.6/angareion-skills-claude-v0.14.6.zip) |
+| Perplexity | [`angareion-skills-perplexity-v0.14.6.zip`](https://github.com/angareion/releases/releases/download/ang-v0.14.6/angareion-skills-perplexity-v0.14.6.zip) |
+| Codex plugin | [`angareion-codex-plugin-v0.14.6.tar.gz`](https://github.com/angareion/releases/releases/download/ang-v0.14.6/angareion-codex-plugin-v0.14.6.tar.gz) |
+| All skills, as a zip | [`angareion-skills-v0.14.6.zip`](https://github.com/angareion/releases/releases/download/ang-v0.14.6/angareion-skills-v0.14.6.zip) |
+| All skills, as a tarball | [`angareion-skills-v0.14.6.tar.gz`](https://github.com/angareion/releases/releases/download/ang-v0.14.6/angareion-skills-v0.14.6.tar.gz) |
 
 Looking for an older version? Browse the [`ang-v*` releases](https://github.com/angareion/releases/releases?q=ang-v)
 and the [`angareion-mcp-v*` releases](https://github.com/angareion/releases/releases?q=angareion-mcp-v).
